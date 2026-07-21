@@ -9,7 +9,7 @@
 - 🌱 Currently learning Machine Learning & Deep Learning
 - 💡 Interested in AI, Computer Vision, and Software Engineering
 - 🔭 Building projects with Java, C#, Python, JavaScript, PHP, and HTML
-- 📫 Reach me: your-email@example.com
+- 📫 Reach me: 23-50344-1@student.aiub.edu
 
 ## 💻 Languages & Tools
 
